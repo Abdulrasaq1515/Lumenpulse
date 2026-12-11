@@ -47,7 +47,7 @@
     "@stellar/stellar-sdk": "^14.4.3",
     "@types/qrcode": "^1.5.6",
     "@types/speakeasy": "^2.0.10",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "bcrypt": "^6.0.0",
     "bullmq": "^5.71.1",
     "cache-manager": "^7.2.8",
@@ -60,7 +60,7 @@
     "ip-range-check": "^0.2.0",
     "keyv": "^5.6.0",
     "multer": "^2.1.1",
-    "node-telegram-bot-api": "^0.66.0",
+    "node-telegram-bot-api": "^2.5.0",
     "otplib": "^13.4.0",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
@@ -79,7 +79,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^0.1.0",
     "@eslint/js": "^9.18.0",
-    "@nestjs/cli": "^10.4.9",
+    "@nestjs/cli": "^12.0.15",
     "@nestjs/schematics": "^10.2.3",
     "@nestjs/testing": "^11.0.1",
     "@types/bcrypt": "^6.0.0",
@@ -104,9 +104,9 @@
     "ts-loader": "^9.5.2",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "typeorm": "^0.3.28",
+    "typeorm": "^1.1.4",
     "typescript": "^5.7.3",
-    "typescript-eslint": "^8.20.0"
+    "typescript-eslint": "^8.75.0"
   },
   "jest": {
     "moduleFileExtensions": [
